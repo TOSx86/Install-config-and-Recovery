@@ -1,0 +1,1390 @@
+===== SYSTEM =====
+computer
+    description: Desktop Computer
+    product: B660 (Default string)
+    vendor: Intel
+    version: E1.0G
+    serial: [REMOVED]
+    width: 64 bits
+    capabilities: smbios-3.5.0 dmi-3.5.0 smp vsyscall32
+    configuration: boot=normal chassis=desktop family=Default string sku=Default string uuid=[REMOVED]
+  *-core
+       description: Motherboard
+       product: B660
+       vendor: Intel
+       physical id: 0
+       version: E1.0G
+       serial: [REMOVED]
+       slot: Default string
+     *-firmware
+          description: BIOS
+          vendor: American Megatrends International, LLC.
+          physical id: 0
+          version: 5.27
+          date: 03/07/2023
+          size: 64KiB
+          capabilities: pci upgrade shadowing cdboot bootselect socketedrom edd int13floppynec int13floppytoshiba int13floppy360 int13floppy1200 int13floppy720 int13floppy2880 int5printscreen int9keyboard int14serial int17printer int10video acpi usb biosbootspecification uefi
+     *-memory
+          description: System Memory
+          physical id: 27
+          slot: System board or motherboard
+          size: 32GiB
+        *-bank:0
+             description: DIMM DDR4 Synchronous 3200 MHz (0.3 ns)
+             product: 99P5734-061.A00G
+             vendor: Kingston
+             physical id: 0
+             serial: [REMOVED]
+             slot: Controller0-ChannelA-DIMM0
+             size: 16GiB
+             width: 64 bits
+             clock: 3200MHz (0.3ns)
+        *-bank:1
+             description: DIMM DDR4 Synchronous 3200 MHz (0.3 ns)
+             product: 99P5734-061.A00G
+             vendor: Kingston
+             physical id: 1
+             serial: [REMOVED]
+             slot: Controller1-ChannelA-DIMM0
+             size: 16GiB
+             width: 64 bits
+             clock: 3200MHz (0.3ns)
+     *-cache:0
+          description: L1 cache
+          physical id: 34
+          slot: L1 Cache
+          size: 288KiB
+          capacity: 288KiB
+          capabilities: synchronous internal write-back data
+          configuration: level=1
+     *-cache:1
+          description: L1 cache
+          physical id: 35
+          slot: L1 Cache
+          size: 192KiB
+          capacity: 192KiB
+          capabilities: synchronous internal write-back instruction
+          configuration: level=1
+     *-cache:2
+          description: L2 cache
+          physical id: 36
+          slot: L2 Cache
+          size: 7680KiB
+          capacity: 7680KiB
+          capabilities: synchronous internal write-back unified
+          configuration: level=2
+     *-cache:3
+          description: L3 cache
+          physical id: 37
+          slot: L3 Cache
+          size: 24MiB
+          capacity: 24MiB
+          capabilities: synchronous internal write-back unified
+          configuration: level=3
+     *-cache:4
+          description: L1 cache
+          physical id: 38
+          slot: L1 Cache
+          size: 256KiB
+          capacity: 256KiB
+          capabilities: synchronous internal write-back data
+          configuration: level=1
+     *-cache:5
+          description: L1 cache
+          physical id: 39
+          slot: L1 Cache
+          size: 512KiB
+          capacity: 512KiB
+          capabilities: synchronous internal write-back instruction
+          configuration: level=1
+     *-cache:6
+          description: L2 cache
+          physical id: 3a
+          slot: L2 Cache
+          size: 4MiB
+          capacity: 4MiB
+          capabilities: synchronous internal write-back unified
+          configuration: level=2
+     *-cache:7
+          description: L3 cache
+          physical id: 3b
+          slot: L3 Cache
+          size: 24MiB
+          capacity: 24MiB
+          capabilities: synchronous internal write-back unified
+          configuration: level=3
+     *-cpu
+          description: CPU
+          product: 12th Gen Intel(R) Core(TM) i7-12700H
+          vendor: Intel Corp.
+          physical id: 3c
+          bus info: cpu@0
+          version: 6.154.3
+          serial: [REMOVED]
+          slot: U3E1
+          size: 733MHz
+          capacity: 4600MHz
+          width: 64 bits
+          clock: 100MHz
+          capabilities: lm fpu fpu_exception wp vme de pse tsc msr pae mce cx8 apic sep mtrr pge mca cmov pat pse36 clflush dts acpi mmx fxsr sse sse2 ss ht tm pbe syscall nx pdpe1gb rdtscp x86-64 constant_tsc art arch_perfmon pebs bts rep_good nopl xtopology nonstop_tsc cpuid aperfmperf tsc_known_freq pni pclmulqdq dtes64 monitor ds_cpl smx est tm2 ssse3 sdbg fma cx16 xtpr pdcm pcid sse4_1 sse4_2 x2apic movbe popcnt tsc_deadline_timer aes xsave avx f16c rdrand lahf_lm abm 3dnowprefetch cpuid_fault epb ssbd ibrs ibpb stibp ibrs_enhanced fsgsbase tsc_adjust bmi1 avx2 smep bmi2 erms invpcid rdseed adx smap clflushopt clwb intel_pt sha_ni xsaveopt xsavec xgetbv1 xsaves split_lock_detect user_shstk avx_vnni dtherm ida arat pln pts hwp hwp_notify hwp_act_window hwp_epp hwp_pkg_req hfi umip pku ospke waitpkg gfni vaes vpclmulqdq rdpid movdiri movdir64b fsrm md_clear serialize arch_lbr ibt flush_l1d arch_capabilities cpufreq
+          configuration: cores=14 enabledcores=14 microcode=1083 threads=20
+     *-pci
+          description: Host bridge
+          product: 12th Gen Core Processor Host Bridge/DRAM Registers
+          vendor: Intel Corporation
+          physical id: 100
+          bus info: pci@0000:00:00.0
+          version: 02
+          width: 32 bits
+          clock: 33MHz
+          configuration: driver=igen6_edac
+          resources: irq:0
+        *-pci:0
+             description: PCI bridge
+             product: 12th Gen Core Processor PCI Express x16 Controller #1
+             vendor: Intel Corporation
+             physical id: 1
+             bus info: pci@0000:00:01.0
+             version: 02
+             width: 32 bits
+             clock: 33MHz
+             capabilities: pci pciexpress msi pm normal_decode bus_master cap_list
+             configuration: driver=pcieport
+             resources: irq:120 memory:51500000-515fffff
+           *-usb
+                description: USB controller
+                product: ASM2142/ASM3142 USB 3.1 Host Controller
+                vendor: ASMedia Technology Inc.
+                physical id: 0
+                bus info: pci@0000:01:00.0
+                version: 00
+                width: 64 bits
+                clock: 33MHz
+                capabilities: msi msix pm pciexpress xhci bus_master cap_list
+                configuration: driver=xhci_hcd latency=0
+                resources: irq:16 memory:51500000-51507fff
+              *-usbhost:0
+                   product: xHCI Host Controller
+                   vendor: Linux 7.0.0-30-generic xhci-hcd
+                   physical id: 0
+                   bus info: usb@3
+                   logical name: usb3
+                   version: 7.00
+                   capabilities: usb-2.00
+                   configuration: driver=hub slots=2 speed=480Mbit/s
+              *-usbhost:1
+                   product: xHCI Host Controller
+                   vendor: Linux 7.0.0-30-generic xhci-hcd
+                   physical id: 1
+                   bus info: usb@4
+                   logical name: usb4
+                   version: 7.00
+                   capabilities: usb-3.10
+                   configuration: driver=hub slots=2 speed=10000Mbit/s
+        *-display
+             description: VGA compatible controller
+             product: Alder Lake-P GT2 [Iris Xe Graphics]
+             vendor: Intel Corporation
+             physical id: 2
+             bus info: pci@0000:00:02.0
+             logical name: /dev/fb0
+             version: 0c
+             width: 64 bits
+             clock: 33MHz
+             capabilities: pciexpress msi pm vga_controller bus_master cap_list rom fb
+             configuration: depth=32 driver=i915 latency=0 mode=1920x1080 resolution=1920,1080 visual=truecolor xres=1920 yres=1080
+             resources: irq:157 memory:50000000-50ffffff memory:40000000-4fffffff ioport:6000(size=64) memory:c0000-dffff memory:52000000-58ffffff
+        *-pci:1
+             description: PCI bridge
+             product: 12th Gen Core Processor PCI Express x4 Controller #0
+             vendor: Intel Corporation
+             physical id: 6
+             bus info: pci@0000:00:06.0
+             version: 02
+             width: 32 bits
+             clock: 33MHz
+             capabilities: pci pciexpress msi pm normal_decode bus_master cap_list
+             configuration: driver=pcieport
+             resources: irq:121
+        *-pci:2
+             description: PCI bridge
+             product: 12th Gen Core Processor PCI Express x4 Controller #2
+             vendor: Intel Corporation
+             physical id: 6.2
+             bus info: pci@0000:00:06.2
+             version: 02
+             width: 32 bits
+             clock: 33MHz
+             capabilities: pci pciexpress msi pm normal_decode bus_master cap_list
+             configuration: driver=pcieport
+             resources: irq:122 ioport:5000(size=4096) memory:51400000-514fffff
+           *-sata
+                description: SATA controller
+                product: JMB58x AHCI SATA controller
+                vendor: JMicron Technology Corp.
+                physical id: 0
+                bus info: pci@0000:03:00.0
+                version: 00
+                width: 32 bits
+                clock: 33MHz
+                capabilities: sata pm msi pciexpress ahci_1.0 bus_master cap_list rom
+                configuration: driver=ahci latency=0
+                resources: irq:136 ioport:5200(size=128) ioport:5180(size=128) ioport:5100(size=128) ioport:5080(size=128) ioport:5000(size=128) memory:51410000-51411fff memory:51400000-5140ffff
+        *-generic:0 UNCLAIMED
+             description: System peripheral
+             product: 12th Gen Core Processor Gaussian & Neural Accelerator
+             vendor: Intel Corporation
+             physical id: 8
+             bus info: pci@0000:00:08.0
+             version: 02
+             width: 64 bits
+             clock: 33MHz
+             capabilities: msi pm cap_list
+             configuration: latency=0
+             resources: memory:51627000-51627fff
+        *-generic:1
+             description: Signal processing controller
+             product: Platform Monitoring Technology
+             vendor: Intel Corporation
+             physical id: a
+             bus info: pci@0000:00:0a.0
+             version: 01
+             width: 64 bits
+             clock: 33MHz
+             capabilities: pciexpress pm cap_list
+             configuration: driver=intel_vsec latency=0
+             resources: irq:0 memory:51610000-51617fff
+        *-usb
+             description: USB controller
+             product: Alder Lake PCH USB 3.2 xHCI Host Controller
+             vendor: Intel Corporation
+             physical id: 14
+             bus info: pci@0000:00:14.0
+             version: 01
+             width: 64 bits
+             clock: 33MHz
+             capabilities: pm msi xhci bus_master cap_list
+             configuration: driver=xhci_hcd latency=0
+             resources: irq:126 memory:51600000-5160ffff
+           *-usbhost:0
+                product: xHCI Host Controller
+                vendor: Linux 7.0.0-30-generic xhci-hcd
+                physical id: 0
+                bus info: usb@1
+                logical name: usb1
+                version: 7.00
+                capabilities: usb-2.00
+                configuration: driver=hub slots=12 speed=480Mbit/s
+              *-usb:0
+                   description: USB hub
+                   product: ASM107x
+                   vendor: Asmedia
+                   physical id: 1
+                   bus info: usb@1:1
+                   version: 0.01
+                   serial: [REMOVED]
+                   capabilities: usb-2.10
+                   configuration: driver=hub maxpower=100mA slots=4 speed=480Mbit/s
+              *-usb:1
+                   description: USB hub
+                   product: USB2.0 Hub
+                   vendor: Genesys Logic, Inc.
+                   physical id: 7
+                   bus info: usb@1:7
+                   version: 77.63
+                   capabilities: usb-2.00
+                   configuration: driver=hub maxpower=100mA slots=4 speed=480Mbit/s
+                 *-usb:0
+                      description: Keyboard
+                      product: Thermaltake Tt eSPORTS MEKA G UNIT gaming keyboard
+                      vendor: Thermaltake
+                      physical id: 3
+                      bus info: usb@1:7.3
+                      logical name: input7
+                      logical name: /dev/input/event4
+                      logical name: input7::capslock
+                      logical name: input7::numlock
+                      logical name: input7::scrolllock
+                      logical name: input8
+                      logical name: /dev/input/event5
+                      logical name: input9
+                      logical name: /dev/input/event6
+                      version: 1.22
+                      capabilities: usb-2.00 usb
+                      configuration: driver=usbhid maxpower=100mA speed=12Mbit/s
+                 *-usb:1
+                      description: Audio device
+                      product: HOLTEK  HOLTEK USB PHONE Consumer Control
+                      vendor: HOLTEK
+                      physical id: 4
+                      bus info: usb@1:7.4
+                      logical name: card1
+                      logical name: /dev/snd/controlC1
+                      logical name: /dev/snd/pcmC1D0c
+                      logical name: /dev/snd/pcmC1D0p
+                      logical name: input10
+                      logical name: /dev/input/event7
+                      version: 1.00
+                      capabilities: usb-1.10 audio-control usb
+                      configuration: driver=usbhid maxpower=500mA speed=12Mbit/s
+              *-usb:2
+                   description: Mouse
+                   product: PixArt USB Optical Mouse
+                   vendor: PixArt
+                   physical id: 8
+                   bus info: usb@1:8
+                   logical name: input6
+                   logical name: /dev/input/event3
+                   logical name: /dev/input/mouse0
+                   version: 1.00
+                   capabilities: usb-2.00 usb
+                   configuration: driver=usbhid maxpower=100mA speed=2Mbit/s
+           *-usbhost:1
+                product: xHCI Host Controller
+                vendor: Linux 7.0.0-30-generic xhci-hcd
+                physical id: 1
+                bus info: usb@2
+                logical name: usb2
+                version: 7.00
+                capabilities: usb-3.10
+                configuration: driver=hub slots=4 speed=10000Mbit/s
+              *-usb:0
+                   description: USB hub
+                   product: ASM107x
+                   vendor: Asmedia
+                   physical id: 1
+                   bus info: usb@2:1
+                   version: 0.01
+                   serial: [REMOVED]
+                   capabilities: usb-3.00
+                   configuration: driver=hub maxpower=8mA slots=4 speed=5000Mbit/s
+              *-usb:1
+                   description: Mass storage device
+                   product: Disk 20
+                   vendor: USB
+                   physical id: 3
+                   bus info: usb@2:3
+                   logical name: scsi7
+                   version: 2.00
+                   serial: [REMOVED]
+                   capabilities: usb-3.20 scsi emulated scsi-host
+                   configuration: driver=usb-storage maxpower=144mA speed=5000Mbit/s
+                 *-disk
+                      description: SCSI Disk
+                      product: ProductCode
+                      vendor: VendorC
+                      physical id: 0.0.0
+                      bus info: scsi@7:0.0.0
+                      logical name: /dev/sda
+                      version: 3.00
+                      size: 58GiB (62GB)
+                      capabilities: removable
+                      configuration: ansiversion=4 logicalsectorsize=512 sectorsize=512
+                    *-medium
+                         physical id: 0
+                         logical name: /dev/sda
+                         size: 58GiB (62GB)
+                         capabilities: partitioned partitioned:dos
+                         configuration: signature=00073381
+                       *-volume
+                            description: Windows FAT volume
+                            vendor: MSWIN4.1
+                            physical id: 1
+                            logical name: /dev/sda1
+                            logical name: /cdrom
+                            version: FAT32
+                            serial: [REMOVED]
+                            size: 58GiB
+                            capacity: 58GiB
+                            capabilities: primary bootable fat initialized
+                            configuration: FATs=2 filesystem=fat label=UBUNTU 26_0 mount.fstype=vfat mount.options=ro,noatime,fmask=0022,dmask=0022,codepage=437,iocharset=iso8859-1,shortname=mixed,errors=remount-ro state=mounted
+        *-memory UNCLAIMED
+             description: RAM memory
+             product: Alder Lake PCH Shared SRAM
+             vendor: Intel Corporation
+             physical id: 14.2
+             bus info: pci@0000:00:14.2
+             version: 01
+             width: 64 bits
+             clock: 33MHz (30.3ns)
+             capabilities: pm cap_list
+             configuration: latency=0
+             resources: memory:5161c000-5161ffff memory:51626000-51626fff
+        *-communication
+             description: Communication controller
+             product: Alder Lake PCH HECI Controller
+             vendor: Intel Corporation
+             physical id: 16
+             bus info: pci@0000:00:16.0
+             version: 01
+             width: 64 bits
+             clock: 33MHz
+             capabilities: pm msi bus_master cap_list
+             configuration: driver=mei_me latency=0
+             resources: irq:156 memory:51625000-51625fff
+        *-sata
+             description: SATA controller
+             product: Alder Lake-P SATA AHCI Controller
+             vendor: Intel Corporation
+             physical id: 17
+             bus info: pci@0000:00:17.0
+             version: 01
+             width: 32 bits
+             clock: 66MHz
+             capabilities: sata msi pm ahci_1.0 bus_master cap_list
+             configuration: driver=ahci latency=0
+             resources: irq:135 memory:51620000-51621fff memory:51624000-516240ff ioport:6090(size=8) ioport:6080(size=4) ioport:6060(size=32) memory:51623000-516237ff
+        *-pci:3
+             description: PCI bridge
+             product: Alder Lake PCI Express x4 Root Port #5
+             vendor: Intel Corporation
+             physical id: 1c
+             bus info: pci@0000:00:1c.0
+             version: 01
+             width: 32 bits
+             clock: 33MHz
+             capabilities: pci pciexpress msi pm normal_decode bus_master cap_list
+             configuration: driver=pcieport
+             resources: irq:123 memory:51300000-513fffff
+           *-nvme
+                description: NVMe device
+                product: HFS512GD9TNG-62A0A
+                vendor: SK hynix
+                physical id: 0
+                bus info: pci@0000:04:00.0
+                logical name: /dev/nvme0
+                version: 80001E00
+                serial: [REMOVED]
+                width: 64 bits
+                clock: 33MHz
+                capabilities: nvme pm pciexpress msix nvm_express bus_master cap_list
+                configuration: driver=nvme latency=0 nqn=nqn.2014.08.org.nvmexpress:1c5c1c5cMN93N016811703636   HFS512GD9TNG-62A0A state=live
+                resources: irq:16 memory:51300000-51303fff
+              *-namespace:0
+                   description: NVMe disk
+                   physical id: 0
+                   logical name: hwmon2
+              *-namespace:1
+                   description: NVMe disk
+                   physical id: 2
+                   logical name: /dev/ng0n1
+              *-namespace:2
+                   description: NVMe disk
+                   physical id: 1
+                   bus info: nvme@0:1
+                   logical name: /dev/nvme0n1
+                   size: 476GiB (512GB)
+                   capabilities: gpt-1.00 partitioned partitioned:gpt
+                   configuration: guid=c17c0f54-8fee-4042-bf27-76f3880b1e8e logicalsectorsize=512 sectorsize=512 wwid=nvme.1c5c-4d4e39334e303136383131373033363336-484653353132474439544e472d3632413041-00000001
+                 *-volume:0
+                      description: Windows FAT volume
+                      vendor: mkfs.fat
+                      physical id: 1
+                      bus info: nvme@0:1,1
+                      logical name: /dev/nvme0n1p1
+                      version: FAT16
+                      serial: [REMOVED]
+                      size: 31MiB
+                      capacity: 31MiB
+                      capabilities: boot fat initialized
+                      configuration: FATs=2 filesystem=fat label=casaos-boot name=casaos-boot
+                 *-volume:1
+                      description: EFI partition
+                      physical id: 2
+                      bus info: nvme@0:1,2
+                      logical name: /dev/nvme0n1p2
+                      serial: [REMOVED]
+                      capacity: 23MiB
+                      configuration: name=casaos-kernel0
+                 *-volume:2
+                      description: EFI partition
+                      physical id: 3
+                      bus info: nvme@0:1,3
+                      logical name: /dev/nvme0n1p3
+                      serial: [REMOVED]
+                      capacity: 6143MiB
+                      configuration: name=casaos-system0
+                 *-volume:3
+                      description: EFI partition
+                      physical id: 4
+                      bus info: nvme@0:1,4
+                      logical name: /dev/nvme0n1p4
+                      serial: [REMOVED]
+                      capacity: 23MiB
+                      configuration: name=casaos-kernel1
+                 *-volume:4
+                      description: EFI partition
+                      physical id: 5
+                      bus info: nvme@0:1,5
+                      logical name: /dev/nvme0n1p5
+                      serial: [REMOVED]
+                      capacity: 6143MiB
+                      configuration: name=casaos-system1
+                 *-volume:5
+                      description: EFI partition
+                      physical id: 6
+                      bus info: nvme@0:1,6
+                      logical name: /dev/nvme0n1p6
+                      serial: [REMOVED]
+                      capacity: 8191KiB
+                      configuration: name=casaos-bootstate
+                 *-volume:6
+                      description: EXT4 volume
+                      vendor: Linux
+                      physical id: 7
+                      bus info: nvme@0:1,7
+                      logical name: /dev/nvme0n1p7
+                      version: 1.0
+                      serial: [REMOVED]
+                      size: 96MiB
+                      capabilities: journaled extended_attributes large_files huge_files dir_nlink 64bit extents ext4 ext2 initialized
+                      configuration: created=2026-09-29 09:47:09 filesystem=ext4 label=casaos-overlay lastmountpoint=/mnt/overlay modified=2026-12-20 15:52:16 mounted=2026-12-20 15:52:01 name=casaos-overlay state=clean
+                 *-volume:7
+                      description: EXT4 volume
+                      vendor: Linux
+                      physical id: 8
+                      bus info: nvme@0:1,8
+                      logical name: /dev/nvme0n1p8
+                      version: 1.0
+                      serial: [REMOVED]
+                      size: 464GiB
+                      capacity: 464GiB
+                      capabilities: journaled extended_attributes large_files huge_files dir_nlink 64bit extents ext4 ext2 initialized
+                      configuration: created=2026-09-29 09:47:09 filesystem=ext4 label=casaos-data lastmountpoint=/var/lib/casaos_data modified=2026-12-20 15:52:16 mounted=2026-12-20 15:52:06 name=casaos-data state=clean
+        *-pci:4
+             description: PCI bridge
+             product: Alder Lake PCI Express Root Port #9
+             vendor: Intel Corporation
+             physical id: 1d
+             bus info: pci@0000:00:1d.0
+             version: 01
+             width: 32 bits
+             clock: 33MHz
+             capabilities: pci pciexpress msi pm normal_decode bus_master cap_list
+             configuration: driver=pcieport
+             resources: irq:124 ioport:4000(size=4096) memory:51200000-512fffff
+           *-network
+                description: Ethernet interface
+                product: RTL8125 2.5GbE Controller
+                vendor: Realtek Semiconductor Co., Ltd.
+                physical id: 0
+                bus info: pci@0000:05:00.0
+                logical name: enp5s0
+                version: 05
+                serial: [REMOVED]
+                capacity: 1Gbit/s
+                width: 64 bits
+                clock: 33MHz
+                capabilities: pm msi pciexpress msix vpd bus_master cap_list ethernet physical tp mii 10bt 10bt-fd 100bt 100bt-fd 1000bt-fd autonegotiation
+                configuration: autonegotiation=on broadcast=yes driver=r8169 driverversion=7.0.0-30-generic firmware=rtl8125b-2_0.0.2 07/13/20 latency=0 link=no multicast=yes port=twisted pair
+                resources: irq:16 ioport:4000(size=256) memory:51200000-5120ffff memory:51210000-51213fff
+        *-pci:5
+             description: PCI bridge
+             product: Alder Lake PCI Express x1 Root Port #10
+             vendor: Intel Corporation
+             physical id: 1d.1
+             bus info: pci@0000:00:1d.1
+             version: 01
+             width: 32 bits
+             clock: 33MHz
+             capabilities: pci pciexpress msi pm normal_decode bus_master cap_list
+             configuration: driver=pcieport
+             resources: irq:125 ioport:3000(size=4096) memory:51100000-511fffff
+           *-network
+                description: Ethernet interface
+                product: RTL8111/8168/8211/8411 PCI Express Gigabit Ethernet Controller
+                vendor: Realtek Semiconductor Co., Ltd.
+                physical id: 0
+                bus info: pci@0000:06:00.0
+                logical name: enp6s0
+                version: 15
+                serial: [REMOVED]
+                size: 1Gbit/s
+                capacity: 1Gbit/s
+                width: 64 bits
+                clock: 33MHz
+                capabilities: pm msi pciexpress msix bus_master cap_list ethernet physical tp mii 10bt 10bt-fd 100bt 100bt-fd 1000bt-fd autonegotiation
+                configuration: autonegotiation=on broadcast=yes driver=r8169 driverversion=7.0.0-30-generic duplex=full firmware=rtl8168h-2_0.0.2 02/26/15 ip=[REMOVED] latency=0 link=yes multicast=yes port=twisted pair speed=1Gbit/s
+                resources: irq:17 ioport:3000(size=256) memory:51104000-51104fff memory:51100000-51103fff
+        *-isa
+             description: ISA bridge
+             product: Alder Lake PCH eSPI Controller
+             vendor: Intel Corporation
+             physical id: 1f
+             bus info: pci@0000:00:1f.0
+             version: 01
+             width: 32 bits
+             clock: 33MHz
+             capabilities: isa bus_master
+             configuration: latency=0
+           *-pnp00:00
+                product: PnP device PNP0303
+                physical id: 0
+                capabilities: pnp
+                configuration: driver=i8042 kbd
+           *-pnp00:01
+                product: PnP device PNP0f03
+                physical id: 1
+                capabilities: pnp
+                configuration: driver=i8042 aux
+           *-pnp00:02
+                product: PnP device PNP0501
+                physical id: 2
+                capabilities: pnp
+                configuration: driver=serial
+        *-multimedia
+             description: Audio device
+             product: Alder Lake PCH-P High Definition Audio Controller
+             vendor: Intel Corporation
+             physical id: 1f.3
+             bus info: pci@0000:00:1f.3
+             logical name: card0
+             logical name: /dev/snd/controlC0
+             logical name: /dev/snd/hwC0D0
+             logical name: /dev/snd/hwC0D2
+             logical name: /dev/snd/pcmC0D0c
+             logical name: /dev/snd/pcmC0D0p
+             logical name: /dev/snd/pcmC0D2c
+             logical name: /dev/snd/pcmC0D3p
+             logical name: /dev/snd/pcmC0D7p
+             logical name: /dev/snd/pcmC0D8p
+             logical name: /dev/snd/pcmC0D9p
+             version: 01
+             width: 64 bits
+             clock: 33MHz
+             capabilities: pm msi hda_compatible bus_master cap_list
+             configuration: driver=snd_hda_intel latency=32
+             resources: irq:158 memory:51618000-5161bfff memory:51000000-510fffff
+           *-input:0
+                product: HDA Intel PCH Rear Mic
+                physical id: 0
+                logical name: input13
+                logical name: /dev/input/event9
+           *-input:1
+                product: HDA Intel PCH Front Mic
+                physical id: 1
+                logical name: input14
+                logical name: /dev/input/event10
+           *-input:2
+                product: HDA Intel PCH Line
+                physical id: 2
+                logical name: input15
+                logical name: /dev/input/event11
+           *-input:3
+                product: HDA Intel PCH Line Out
+                physical id: 3
+                logical name: input16
+                logical name: /dev/input/event12
+           *-input:4
+                product: HDA Intel PCH Front Headphone
+                physical id: 4
+                logical name: input17
+                logical name: /dev/input/event13
+           *-input:5
+                product: HDA Intel PCH HDMI/DP,pcm=3
+                physical id: 5
+                logical name: input18
+                logical name: /dev/input/event14
+           *-input:6
+                product: HDA Intel PCH HDMI/DP,pcm=7
+                physical id: 6
+                logical name: input19
+                logical name: /dev/input/event15
+           *-input:7
+                product: HDA Intel PCH HDMI/DP,pcm=8
+                physical id: 7
+                logical name: input20
+                logical name: /dev/input/event16
+           *-input:8
+                product: HDA Intel PCH HDMI/DP,pcm=9
+                physical id: 8
+                logical name: input21
+                logical name: /dev/input/event17
+        *-serial:0
+             description: SMBus
+             product: Alder Lake PCH-P SMBus Host Controller
+             vendor: Intel Corporation
+             physical id: 1f.4
+             bus info: pci@0000:00:1f.4
+             version: 01
+             width: 64 bits
+             clock: 33MHz
+             configuration: driver=i801_smbus latency=0
+             resources: irq:16 memory:51622000-516220ff ioport:efa0(size=32)
+        *-serial:1
+             description: Serial bus controller
+             product: Alder Lake-P PCH SPI Controller
+             vendor: Intel Corporation
+             physical id: 1f.5
+             bus info: pci@0000:00:1f.5
+             version: 01
+             width: 32 bits
+             clock: 33MHz
+             configuration: driver=intel-spi latency=0
+             resources: irq:0 memory:3f800000-3f800fff
+  *-power:0 UNCLAIMED
+       description: Default string
+       product: Default string
+       vendor: Default string
+       physical id: 1
+       version: Default string
+       serial: [REMOVED]
+       capacity: 32768mWh
+  *-power:1 UNCLAIMED
+       description: Default string
+       product: Default string
+       vendor: Default string
+       physical id: 2
+       version: Default string
+       serial: [REMOVED]
+       capacity: 32768mWh
+  *-power:2 UNCLAIMED
+       description: Default string
+       product: Default string
+       vendor: Default string
+       physical id: 3
+       version: Default string
+       serial: [REMOVED]
+       capacity: 32768mWh
+  *-input:0
+       product: Sleep Button
+       physical id: 4
+       logical name: input0
+       logical name: /dev/input/event0
+       capabilities: platform
+  *-input:1
+       product: Power Button
+       physical id: 5
+       logical name: input1
+       logical name: /dev/input/event1
+       capabilities: platform
+  *-input:2
+       product: Video Bus
+       physical id: 6
+       logical name: input12
+       logical name: /dev/input/event8
+       capabilities: platform
+  *-input:3
+       product: Power Button
+       physical id: 7
+       logical name: input2
+       logical name: /dev/input/event2
+       capabilities: platform
+
+===== CPU =====
+Architecture:                            x86_64
+CPU op-mode(s):                          32-bit, 64-bit
+Address sizes:                           39 bits physical, 48 bits virtual
+Byte Order:                              Little Endian
+CPU(s):                                  20
+On-line CPU(s) list:                     0-19
+Vendor ID:                               GenuineIntel
+Model name:                              12th Gen Intel(R) Core(TM) i7-12700H
+CPU family:                              6
+Model:                                   154
+Thread(s) per core:                      2
+Core(s) per socket:                      14
+Socket(s):                               1
+Stepping:                                3
+CPU(s) scaling MHz:                      20%
+CPU max MHz:                             4700.0000
+CPU min MHz:                             400.0000
+BogoMIPS:                                5376.00
+Flags:                                   fpu vme de pse tsc msr pae mce cx8 apic sep mtrr pge mca cmov pat pse36 clflush dts acpi mmx fxsr sse sse2 ss ht tm pbe syscall nx pdpe1gb rdtscp lm constant_tsc art arch_perfmon pebs bts rep_good nopl xtopology nonstop_tsc cpuid aperfmperf tsc_known_freq pni pclmulqdq dtes64 monitor ds_cpl smx est tm2 ssse3 sdbg fma cx16 xtpr pdcm pcid sse4_1 sse4_2 x2apic movbe popcnt tsc_deadline_timer aes xsave avx f16c rdrand lahf_lm abm 3dnowprefetch cpuid_fault epb ssbd ibrs ibpb stibp ibrs_enhanced fsgsbase tsc_adjust bmi1 avx2 smep bmi2 erms invpcid rdseed adx smap clflushopt clwb intel_pt sha_ni xsaveopt xsavec xgetbv1 xsaves split_lock_detect user_shstk avx_vnni dtherm ida arat pln pts hwp hwp_notify hwp_act_window hwp_epp hwp_pkg_req hfi umip pku ospke waitpkg gfni vaes vpclmulqdq rdpid movdiri movdir64b fsrm md_clear serialize arch_lbr ibt flush_l1d arch_capabilities
+L1d cache:                               544 KiB (14 instances)
+L1i cache:                               704 KiB (14 instances)
+L2 cache:                                11.5 MiB (8 instances)
+L3 cache:                                24 MiB (1 instance)
+NUMA node(s):                            1
+NUMA node0 CPU(s):                       0-19
+Vulnerability Gather data sampling:      Not affected
+Vulnerability Ghostwrite:                Not affected
+Vulnerability Indirect target selection: Not affected
+Vulnerability Itlb multihit:             Not affected
+Vulnerability L1tf:                      Not affected
+Vulnerability Mds:                       Not affected
+Vulnerability Meltdown:                  Not affected
+Vulnerability Mmio stale data:           Not affected
+Vulnerability Old microcode:             Not affected
+Vulnerability Reg file data sampling:    Mitigation; Clear Register File
+Vulnerability Retbleed:                  Not affected
+Vulnerability Spec rstack overflow:      Not affected
+Vulnerability Spec store bypass:         Mitigation; Speculative Store Bypass disabled via prctl
+Vulnerability Spectre v1:                Mitigation; usercopy/swapgs barriers and __user pointer sanitization
+Vulnerability Spectre v2:                Mitigation; Enhanced / Automatic IBRS; IBPB conditional; PBRSB-eIBRS SW sequence; BHI BHI_DIS_S
+Vulnerability Srbds:                     Not affected
+Vulnerability Tsa:                       Not affected
+Vulnerability Tsx async abort:           Not affected
+Vulnerability Vmscape:                   Mitigation; IBPB before exit to userspace
+
+===== MEMORY =====
+# dmidecode 3.6
+Getting SMBIOS data from sysfs.
+SMBIOS 3.5.0 present.
+
+Handle 0x0027, DMI type 16, 23 bytes
+Physical Memory Array
+	Location: System Board Or Motherboard
+	Use: System Memory
+	Error Correction Type: None
+	Maximum Capacity: 64 GB
+	Error Information Handle: Not Provided
+	Number Of Devices: 2
+
+Handle 0x0028, DMI type 17, 92 bytes
+Memory Device
+	Array Handle: 0x0027
+	Error Information Handle: Not Provided
+	Total Width: 64 bits
+	Data Width: 64 bits
+	Size: 16 GB
+	Form Factor: DIMM
+	Set: None
+	Locator: Controller0-ChannelA-DIMM0
+	Bank Locator: BANK 0
+	Type: DDR4
+	Type Detail: Synchronous
+	Speed: 3200 MT/s
+	Manufacturer: Kingston
+	Serial Number: 5290E22F
+	Asset Tag: 9876543210
+	Part Number: 99P5734-061.A00G    
+	Rank: 2
+	Configured Memory Speed: 3200 MT/s
+	Minimum Voltage: 1.2 V
+	Maximum Voltage: 1.238 V
+	Configured Voltage: 1.2 V
+	Memory Technology: DRAM
+	Memory Operating Mode Capability: Volatile memory
+	Firmware Version: Not Specified
+	Module Manufacturer ID: Bank 2, Hex 0x98
+	Module Product ID: Unknown
+	Memory Subsystem Controller Manufacturer ID: Unknown
+	Memory Subsystem Controller Product ID: Unknown
+	Non-Volatile Size: None
+	Volatile Size: 16 GB
+	Cache Size: None
+	Logical Size: None
+
+Handle 0x0029, DMI type 17, 92 bytes
+Memory Device
+	Array Handle: 0x0027
+	Error Information Handle: Not Provided
+	Total Width: 64 bits
+	Data Width: 64 bits
+	Size: 16 GB
+	Form Factor: DIMM
+	Set: None
+	Locator: Controller1-ChannelA-DIMM0
+	Bank Locator: BANK 0
+	Type: DDR4
+	Type Detail: Synchronous
+	Speed: 3200 MT/s
+	Manufacturer: Kingston
+	Serial Number: 10D0E09A
+	Asset Tag: 9876543210
+	Part Number: 99P5734-061.A00G    
+	Rank: 2
+	Configured Memory Speed: 3200 MT/s
+	Minimum Voltage: 1.2 V
+	Maximum Voltage: 1.238 V
+	Configured Voltage: 1.2 V
+	Memory Technology: DRAM
+	Memory Operating Mode Capability: Volatile memory
+	Firmware Version: Not Specified
+	Module Manufacturer ID: Bank 2, Hex 0x98
+	Module Product ID: Unknown
+	Memory Subsystem Controller Manufacturer ID: Unknown
+	Memory Subsystem Controller Product ID: Unknown
+	Non-Volatile Size: None
+	Volatile Size: 16 GB
+	Cache Size: None
+	Logical Size: None
+
+
+===== BIOS =====
+# dmidecode 3.6
+Getting SMBIOS data from sysfs.
+SMBIOS 3.5.0 present.
+
+Handle 0x0000, DMI type 0, 26 bytes
+BIOS Information
+	Vendor: American Megatrends International, LLC.
+	Version: 5.27
+	Release Date: 03/07/2023
+	Address: 0xF0000
+	Runtime Size: 64 kB
+	ROM Size: 0 MB
+	Characteristics:
+		PCI is supported
+		BIOS is upgradeable
+		BIOS shadowing is allowed
+		Boot from CD is supported
+		Selectable boot is supported
+		BIOS ROM is socketed
+		EDD is supported
+		Japanese floppy for NEC 9800 1.2 MB is supported (int 13h)
+		Japanese floppy for Toshiba 1.2 MB is supported (int 13h)
+		5.25"/360 kB floppy services are supported (int 13h)
+		5.25"/1.2 MB floppy services are supported (int 13h)
+		3.5"/720 kB floppy services are supported (int 13h)
+		3.5"/2.88 MB floppy services are supported (int 13h)
+		Print screen service is supported (int 5h)
+		8042 keyboard services are supported (int 9h)
+		Serial services are supported (int 14h)
+		Printer services are supported (int 17h)
+		CGA/mono video services are supported (int 10h)
+		ACPI is supported
+		USB legacy is supported
+		BIOS boot specification is supported
+		Targeted content distribution is supported
+		UEFI is supported
+	BIOS Revision: 5.27
+
+Handle 0x0011, DMI type 13, 22 bytes
+BIOS Language Information
+	Language Description Format: Long
+	Installable Languages: 2
+		en|US|iso8859-1
+		zh|CN|unicode
+	Currently Installed Language: en|US|iso8859-1
+
+
+===== MOTHERBOARD =====
+# dmidecode 3.6
+Getting SMBIOS data from sysfs.
+SMBIOS 3.5.0 present.
+
+Handle 0x0002, DMI type 2, 15 bytes
+Base Board Information
+	Manufacturer: Intel
+	Product Name: B660
+	Version: E1.0G
+	Serial Number: Default string
+	Asset Tag: Default string
+	Features:
+		Board is a hosting board
+		Board is replaceable
+	Location In Chassis: Default string
+	Chassis Handle: 0x0003
+	Type: Motherboard
+	Contained Object Handles: 0
+
+Handle 0x000E, DMI type 10, 6 bytes
+On Board Device Information
+	Type: Unknown
+	Status: Enabled
+	Description: Device 1
+
+Handle 0x003F, DMI type 41, 11 bytes
+Onboard Device
+	Reference Designation: Onboard - Other
+	Type: Other
+	Status: Enabled
+	Type Instance: 1
+	Bus Address: 0000:00:00.0
+
+Handle 0x0040, DMI type 41, 11 bytes
+Onboard Device
+	Reference Designation: Onboard - Video
+	Type: Video
+	Status: Enabled
+	Type Instance: 1
+	Bus Address: 0000:00:02.0
+
+Handle 0x0041, DMI type 41, 11 bytes
+Onboard Device
+	Reference Designation: Onboard - Other
+	Type: Other
+	Status: Enabled
+	Type Instance: 2
+	Bus Address: 0000:00:08.0
+
+Handle 0x0042, DMI type 41, 11 bytes
+Onboard Device
+	Reference Designation: Onboard - Other
+	Type: Other
+	Status: Enabled
+	Type Instance: 3
+	Bus Address: 0000:00:0a.0
+
+Handle 0x0043, DMI type 41, 11 bytes
+Onboard Device
+	Reference Designation: Onboard - Other
+	Type: Other
+	Status: Enabled
+	Type Instance: 4
+	Bus Address: 0000:00:14.0
+
+Handle 0x0044, DMI type 41, 11 bytes
+Onboard Device
+	Reference Designation: Onboard - Other
+	Type: Other
+	Status: Enabled
+	Type Instance: 5
+	Bus Address: 0000:00:14.2
+
+Handle 0x0045, DMI type 41, 11 bytes
+Onboard Device
+	Reference Designation: Onboard - Other
+	Type: Other
+	Status: Enabled
+	Type Instance: 6
+	Bus Address: 0000:00:16.0
+
+Handle 0x0046, DMI type 41, 11 bytes
+Onboard Device
+	Reference Designation: Onboard - SATA
+	Type: SATA Controller
+	Status: Enabled
+	Type Instance: 1
+	Bus Address: 0000:00:17.0
+
+Handle 0x0047, DMI type 41, 11 bytes
+Onboard Device
+	Reference Designation: Onboard - Other
+	Type: Other
+	Status: Enabled
+	Type Instance: 7
+	Bus Address: 0000:00:1f.0
+
+Handle 0x0048, DMI type 41, 11 bytes
+Onboard Device
+	Reference Designation: Onboard - Sound
+	Type: Sound
+	Status: Enabled
+	Type Instance: 1
+	Bus Address: 0000:00:1f.3
+
+Handle 0x0049, DMI type 41, 11 bytes
+Onboard Device
+	Reference Designation: Onboard - Other
+	Type: Other
+	Status: Enabled
+	Type Instance: 8
+	Bus Address: 0000:00:1f.4
+
+Handle 0x004A, DMI type 41, 11 bytes
+Onboard Device
+	Reference Designation: Onboard - Other
+	Type: Other
+	Status: Enabled
+	Type Instance: 9
+	Bus Address: 0000:00:1f.5
+
+
+===== PCI DEVICES =====
+00:00.0 Host bridge [0600]: Intel Corporation 12th Gen Core Processor Host Bridge/DRAM Registers [8086:4641] (rev 02)
+	DeviceName: Onboard - Other
+	Subsystem: Zycoo Co., Ltd Device [6688:0790]
+	Kernel driver in use: igen6_edac
+	Kernel modules: igen6_edac
+00:01.0 PCI bridge [0604]: Intel Corporation 12th Gen Core Processor PCI Express x16 Controller #1 [8086:460d] (rev 02)
+	Subsystem: Zycoo Co., Ltd Device [6688:0790]
+	Kernel driver in use: pcieport
+	Kernel modules: shpchp
+00:02.0 VGA compatible controller [0300]: Intel Corporation Alder Lake-P GT2 [Iris Xe Graphics] [8086:46a6] (rev 0c)
+	DeviceName: Onboard - Video
+	Subsystem: Zycoo Co., Ltd Device [6688:0790]
+	Kernel driver in use: i915
+	Kernel modules: i915, xe
+00:06.0 PCI bridge [0604]: Intel Corporation 12th Gen Core Processor PCI Express x4 Controller #0 [8086:464d] (rev 02)
+	Kernel driver in use: pcieport
+	Kernel modules: shpchp
+00:06.2 PCI bridge [0604]: Intel Corporation 12th Gen Core Processor PCI Express x4 Controller #2 [8086:463d] (rev 02)
+	Kernel driver in use: pcieport
+	Kernel modules: shpchp
+00:08.0 System peripheral [0880]: Intel Corporation 12th Gen Core Processor Gaussian & Neural Accelerator [8086:464f] (rev 02)
+	DeviceName: Onboard - Other
+	Subsystem: Zycoo Co., Ltd Device [6688:0790]
+00:0a.0 Signal processing controller [1180]: Intel Corporation Platform Monitoring Technology [8086:467d] (rev 01)
+	DeviceName: Onboard - Other
+	Kernel driver in use: intel_vsec
+	Kernel modules: intel_vsec
+00:14.0 USB controller [0c03]: Intel Corporation Alder Lake PCH USB 3.2 xHCI Host Controller [8086:51ed] (rev 01)
+	DeviceName: Onboard - Other
+	Subsystem: Zycoo Co., Ltd Device [6688:0790]
+	Kernel driver in use: xhci_hcd
+	Kernel modules: xhci_pci
+00:14.2 RAM memory [0500]: Intel Corporation Alder Lake PCH Shared SRAM [8086:51ef] (rev 01)
+	DeviceName: Onboard - Other
+00:16.0 Communication controller [0780]: Intel Corporation Alder Lake PCH HECI Controller [8086:51e0] (rev 01)
+	DeviceName: Onboard - Other
+	Subsystem: Zycoo Co., Ltd Device [6688:0790]
+	Kernel driver in use: mei_me
+	Kernel modules: mei_me
+00:17.0 SATA controller [0106]: Intel Corporation Alder Lake-P SATA AHCI Controller [8086:51d3] (rev 01)
+	DeviceName: Onboard - SATA
+	Subsystem: Zycoo Co., Ltd Device [6688:0790]
+	Kernel driver in use: ahci
+	Kernel modules: ahci
+00:1c.0 PCI bridge [0604]: Intel Corporation Alder Lake PCI Express x4 Root Port #5 [8086:51bc] (rev 01)
+	Subsystem: Zycoo Co., Ltd Device [6688:0790]
+	Kernel driver in use: pcieport
+	Kernel modules: shpchp
+00:1d.0 PCI bridge [0604]: Intel Corporation Alder Lake PCI Express Root Port #9 [8086:51b0] (rev 01)
+	Subsystem: Zycoo Co., Ltd Device [6688:0790]
+	Kernel driver in use: pcieport
+	Kernel modules: shpchp
+00:1d.1 PCI bridge [0604]: Intel Corporation Alder Lake PCI Express x1 Root Port #10 [8086:51b1] (rev 01)
+	Subsystem: Zycoo Co., Ltd Device [6688:0790]
+	Kernel driver in use: pcieport
+	Kernel modules: shpchp
+00:1f.0 ISA bridge [0601]: Intel Corporation Alder Lake PCH eSPI Controller [8086:5182] (rev 01)
+	DeviceName: Onboard - Other
+	Subsystem: Zycoo Co., Ltd Device [6688:0790]
+00:1f.3 Audio device [0403]: Intel Corporation Alder Lake PCH-P High Definition Audio Controller [8086:51c8] (rev 01)
+	DeviceName: Onboard - Sound
+	Subsystem: Realtek Semiconductor Co., Ltd. Device [10ec:0897]
+	Kernel driver in use: snd_hda_intel
+	Kernel modules: snd_soc_avs, snd_sof_pci_intel_tgl, snd_hda_intel
+00:1f.4 SMBus [0c05]: Intel Corporation Alder Lake PCH-P SMBus Host Controller [8086:51a3] (rev 01)
+	DeviceName: Onboard - Other
+	Subsystem: Zycoo Co., Ltd Device [6688:0790]
+	Kernel driver in use: i801_smbus
+	Kernel modules: i2c_i801
+00:1f.5 Serial bus controller [0c80]: Intel Corporation Alder Lake-P PCH SPI Controller [8086:51a4] (rev 01)
+	DeviceName: Onboard - Other
+	Subsystem: Zycoo Co., Ltd Device [6688:0790]
+	Kernel driver in use: intel-spi
+	Kernel modules: spi_intel_pci
+01:00.0 USB controller [0c03]: ASMedia Technology Inc. ASM2142/ASM3142 USB 3.1 Host Controller [1b21:2142]
+	Subsystem: ASMedia Technology Inc. ASM2142/ASM3142 USB 3.1 Host Controller [1b21:2142]
+	Kernel driver in use: xhci_hcd
+	Kernel modules: xhci_pci
+03:00.0 SATA controller [0106]: JMicron Technology Corp. JMB58x AHCI SATA controller [197b:0585]
+	Subsystem: JMicron Technology Corp. Device [197b:0000]
+	Kernel driver in use: ahci
+	Kernel modules: ahci
+04:00.0 Non-Volatile memory controller [0108]: SK hynix PC401 NVMe Solid State Drive 256GB [1c5c:1527]
+	Subsystem: SK hynix PC401 NVMe Solid State Drive 256GB [1c5c:1527]
+	Kernel driver in use: nvme
+	Kernel modules: nvme
+05:00.0 Ethernet controller [0200]: Realtek Semiconductor Co., Ltd. RTL8125 2.5GbE Controller [10ec:8125] (rev 05)
+	Subsystem: Realtek Semiconductor Co., Ltd. Device [10ec:0123]
+	Kernel driver in use: r8169
+	Kernel modules: r8169
+06:00.0 Ethernet controller [0200]: Realtek Semiconductor Co., Ltd. RTL8111/8168/8211/8411 PCI Express Gigabit Ethernet Controller [10ec:8168] (rev 15)
+	Subsystem: Realtek Semiconductor Co., Ltd. Device [10ec:0123]
+	Kernel driver in use: r8169
+	Kernel modules: r8169
+
+===== USB DEVICES =====
+Bus 001 Device 001: ID 1d6b:0002 Linux Foundation 2.0 root hub
+Bus 001 Device 002: ID 174c:2074 ASMedia Technology Inc. ASM1074 High-Speed hub
+Bus 001 Device 003: ID 05e3:0608 Genesys Logic, Inc. Hub
+Bus 001 Device 004: ID 093a:2510 Pixart Imaging, Inc. Optical Mouse
+Bus 001 Device 005: ID 060b:5253 Solid Year Thermaltake MEKA G-Unit Gaming Keyboard
+Bus 001 Device 006: ID 04d9:2834 Holtek Semiconductor, Inc. HT82A834R Audio MCU
+Bus 002 Device 001: ID 1d6b:0003 Linux Foundation 3.0 root hub
+Bus 002 Device 002: ID 174c:3074 ASMedia Technology Inc. ASM1074 SuperSpeed hub
+Bus 002 Device 003: ID 346d:5678 USB Disk 20
+Bus 003 Device 001: ID 1d6b:0002 Linux Foundation 2.0 root hub
+Bus 004 Device 001: ID 1d6b:0003 Linux Foundation 3.0 root hub
+
+===== BLOCK DEVICES =====
+NAME          SIZE TYPE FSTYPE   MODEL              SERIAL
+loop0         3.2G loop squashfs                    
+loop1       562.7M loop squashfs                    
+loop2       756.4M loop squashfs                    
+loop3          20M loop squashfs                    
+loop4       614.5M loop squashfs                    
+loop5        16.5M loop squashfs                    
+loop6        66.8M loop squashfs                    
+loop7       260.3M loop squashfs                    
+loop8         1.5M loop squashfs                    
+loop9         402M loop squashfs                    
+loop10       91.7M loop squashfs                    
+loop11          4K loop squashfs                    
+loop12      221.1M loop squashfs                    
+loop13      111.4M loop squashfs                    
+loop14       50.1M loop squashfs                    
+loop15       11.8M loop squashfs                    
+loop16       18.8M loop squashfs                    
+loop17        828K loop squashfs                    
+loop18      111.4M loop squashfs                    
+sda          58.6G disk          ProductCode        FCD59983251OA
+└─sda1       58.6G part vfat                        
+nvme0n1     476.9G disk          HFS512GD9TNG-62A0A MN93N016811703636
+├─nvme0n1p1    32M part vfat                        
+├─nvme0n1p2    24M part squashfs                    
+├─nvme0n1p3     6G part squashfs                    
+├─nvme0n1p4    24M part                             
+├─nvme0n1p5     6G part                             
+├─nvme0n1p6     8M part                             
+├─nvme0n1p7    96M part ext4                        
+└─nvme0n1p8 464.8G part ext4                        
+
+===== NVMe =====
+
+===== KERNEL =====
+Linux ubuntu 7.0.0-30-generic #30-Ubuntu SMP PREEMPT_DYNAMIC Fri Jul 31 18:22:54 UTC 2026 x86_64 GNU/Linux
+
+===== LOADED KERNEL MODULES =====
+Module                  Size  Used by
+btrfs                2314240  0
+libblake2b             20480  1 btrfs
+ufs                   122880  0
+qnx4                   16384  0
+hfsplus               172032  0
+hfs                   106496  0
+minix                  53248  0
+msdos                  16384  0
+jfs                   303104  0
+nls_ucs2_utils          8192  1 jfs
+xfs                  2981888  0
+snd_seq_dummy          12288  0
+snd_hrtimer            12288  1
+qrtr                   53248  2
+binfmt_misc            24576  1
+zfs                  6533120  6
+spl                   159744  1 zfs
+snd_hda_codec_intelhdmi    24576  1
+snd_hda_codec_hdmi     65536  1 snd_hda_codec_intelhdmi
+snd_hda_codec_alc662    20480  1
+snd_hda_codec_realtek_lib    65536  1 snd_hda_codec_alc662
+snd_hda_codec_generic   126976  2 snd_hda_codec_alc662,snd_hda_codec_realtek_lib
+xe                   4419584  0
+snd_hda_intel          65536  1
+snd_sof_pci_intel_tgl    16384  0
+snd_sof_pci_intel_cnl    20480  1 snd_sof_pci_intel_tgl
+snd_sof_intel_hda_generic    40960  2 snd_sof_pci_intel_tgl,snd_sof_pci_intel_cnl
+soundwire_intel        86016  1 snd_sof_intel_hda_generic
+snd_sof_intel_hda_sdw_bpt    20480  1 soundwire_intel
+snd_sof_intel_hda_common   200704  4 snd_sof_intel_hda_sdw_bpt,snd_sof_intel_hda_generic,snd_sof_pci_intel_tgl,snd_sof_pci_intel_cnl
+snd_soc_hdac_hda       20480  1 snd_sof_intel_hda_common
+snd_sof_intel_hda_mlink    45056  4 snd_sof_intel_hda_sdw_bpt,soundwire_intel,snd_sof_intel_hda_common,snd_sof_intel_hda_generic
+snd_sof_intel_hda      24576  2 snd_sof_intel_hda_common,snd_sof_intel_hda_generic
+soundwire_cadence      53248  1 soundwire_intel
+snd_sof_pci            24576  3 snd_sof_intel_hda_generic,snd_sof_pci_intel_tgl,snd_sof_pci_intel_cnl
+snd_sof_xtensa_dsp     12288  1 snd_sof_intel_hda_generic
+snd_sof               438272  6 snd_sof_intel_hda_sdw_bpt,snd_sof_pci,snd_sof_intel_hda_common,snd_sof_intel_hda_generic,snd_sof_intel_hda,snd_sof_pci_intel_cnl
+drm_gpusvm_helper      57344  1 xe
+gpu_sched              69632  1 xe
+snd_sof_utils          16384  1 snd_sof
+drm_gpuvm              57344  1 xe
+snd_soc_acpi_intel_match   147456  3 snd_sof_intel_hda_generic,snd_sof_pci_intel_tgl,snd_sof_pci_intel_cnl
+drm_ttm_helper         20480  1 xe
+snd_soc_acpi_intel_sdca_quirks    12288  1 snd_soc_acpi_intel_match
+drm_exec               12288  2 drm_gpuvm,xe
+soundwire_generic_allocation    24576  1 soundwire_intel
+snd_soc_sdw_utils     126976  1 snd_sof_intel_hda_generic
+drm_suballoc_helper    24576  1 xe
+snd_soc_acpi           16384  2 snd_soc_acpi_intel_match,snd_sof_intel_hda_generic
+soundwire_bus        1183744  4 soundwire_intel,snd_soc_sdw_utils,soundwire_generic_allocation,soundwire_cadence
+snd_soc_sdca          126976  2 snd_soc_acpi_intel_sdca_quirks,soundwire_bus
+crc8                   12288  1 soundwire_cadence
+snd_soc_avs           233472  0
+snd_soc_hda_codec      24576  1 snd_soc_avs
+snd_hda_ext_core       32768  7 snd_sof_intel_hda_sdw_bpt,snd_soc_avs,snd_soc_hda_codec,snd_sof_intel_hda_common,snd_soc_hdac_hda,snd_sof_intel_hda_mlink,snd_sof_intel_hda
+snd_hda_codec         212992  10 snd_hda_codec_generic,snd_soc_avs,snd_hda_codec_hdmi,snd_soc_hda_codec,snd_hda_intel,snd_hda_codec_alc662,snd_hda_codec_realtek_lib,snd_soc_hdac_hda,snd_sof_intel_hda,snd_hda_codec_intelhdmi
+snd_hda_core          151552  13 snd_hda_codec_generic,snd_soc_avs,snd_hda_codec_hdmi,snd_soc_hda_codec,snd_hda_intel,snd_hda_codec_alc662,snd_hda_ext_core,snd_hda_codec,snd_sof_intel_hda_common,snd_hda_codec_realtek_lib,snd_soc_hdac_hda,snd_sof_intel_hda,snd_hda_codec_intelhdmi
+snd_intel_dspcfg       45056  5 snd_soc_avs,snd_hda_intel,snd_sof,snd_sof_intel_hda_common,snd_sof_intel_hda_generic
+snd_intel_sdw_acpi     16384  2 snd_intel_dspcfg,snd_sof_intel_hda_generic
+snd_soc_core          446464  8 snd_soc_avs,snd_soc_hda_codec,soundwire_intel,snd_sof,snd_soc_sdca,snd_sof_intel_hda_common,snd_soc_sdw_utils,snd_soc_hdac_hda
+snd_usb_audio         622592  2
+snd_usbmidi_lib        57344  1 snd_usb_audio
+snd_compress           40960  2 snd_soc_avs,snd_soc_core
+ac97_bus               12288  1 snd_soc_core
+snd_hwdep              24576  2 snd_usb_audio,snd_hda_codec
+snd_pcm_dmaengine      20480  1 snd_soc_core
+snd_ump                49152  1 snd_usb_audio
+snd_pcm               208896  16 snd_soc_avs,snd_hda_codec_hdmi,snd_hda_intel,snd_usb_audio,snd_hda_codec,soundwire_intel,snd_sof,snd_soc_sdca,snd_sof_intel_hda_common,snd_compress,snd_sof_intel_hda_generic,snd_soc_core,snd_sof_utils,snd_hda_core,snd_pcm_dmaengine
+intel_rapl_msr         20480  0
+intel_rapl_common      57344  1 intel_rapl_msr
+snd_seq_midi           24576  0
+snd_seq_midi_event     16384  1 snd_seq_midi
+intel_uncore_frequency    12288  0
+intel_uncore_frequency_common    20480  1 intel_uncore_frequency
+snd_rawmidi            57344  3 snd_seq_midi,snd_usbmidi_lib,snd_ump
+snd_seq               126976  9 snd_seq_midi,snd_seq_midi_event,snd_seq_dummy
+i915                 5099520  30
+snd_seq_device         16384  4 snd_seq,snd_seq_midi,snd_ump,snd_rawmidi
+snd_timer              53248  3 snd_seq,snd_hrtimer,snd_pcm
+x86_pkg_temp_thermal    20480  0
+intel_powerclamp       28672  0
+snd                   147456  26 snd_hda_codec_generic,snd_seq,snd_seq_device,snd_hda_codec_hdmi,snd_hwdep,snd_hda_intel,snd_usb_audio,snd_usbmidi_lib,snd_hda_codec,snd_sof,snd_soc_sdca,snd_timer,snd_hda_codec_realtek_lib,snd_compress,snd_soc_sdw_utils,snd_soc_core,snd_ump,snd_pcm,snd_rawmidi
+soundcore              16384  1 snd
+joydev                 32768  0
+input_leds             12288  0
+coretemp               24576  0
+drm_buddy              28672  2 xe,i915
+cmdlinepart            16384  0
+ttm                   135168  3 drm_ttm_helper,xe,i915
+rapl                   20480  0
+drm_display_helper    303104  2 xe,i915
+intel_cstate           20480  0
+cec                   106496  3 drm_display_helper,xe,i915
+spi_nor               180224  0
+rc_core                81920  1 cec
+i2c_algo_bit           16384  2 xe,i915
+mtd                   106496  3 spi_nor,cmdlinepart
+ee1004                 16384  0
+mei_hdcp               28672  0
+spi_intel_pci          12288  0
+mei_pxp                16384  0
+intel_pmc_core        151552  0
+pmt_telemetry          16384  1 intel_pmc_core
+i2c_i801               36864  0
+pmt_discovery          24576  1 pmt_telemetry
+spi_intel              36864  1 spi_intel_pci
+mei_me                 61440  2
+pmt_class              20480  2 pmt_telemetry,pmt_discovery
+i2c_smbus              20480  1 i2c_i801
+mac_hid                12288  0
+i2c_mux                20480  1 i2c_i801
+intel_pmc_ssram_telemetry    16384  1 intel_pmc_core
+ov13858                24576  0
+mei                   184320  5 mei_hdcp,mei_pxp,mei_me
+igen6_edac             28672  0
+v4l2_fwnode            40960  1 ov13858
+v4l2_async             32768  2 v4l2_fwnode,ov13858
+intel_vsec             24576  3 intel_pmc_ssram_telemetry,pmt_telemetry,xe
+videodev              376832  3 v4l2_async,v4l2_fwnode,ov13858
+mc                     90112  4 v4l2_async,videodev,snd_usb_audio,ov13858
+wmi_bmof               12288  0
+acpi_tad               20480  0
+acpi_pad              184320  0
+sch_fq_codel           28672  3
+lp                     32768  0
+ppdev                  24576  0
+msr                    12288  0
+parport                81920  2 lp,ppdev
+efi_pstore             12288  0
+dmi_sysfs              28672  0
+autofs4                61440  2
+overlay               233472  1
+nls_iso8859_1          12288  1
+raid10                 77824  0
+raid456               208896  0
+async_raid6_recov      20480  1 raid456
+async_memcpy           16384  2 raid456,async_raid6_recov
+async_pq               20480  2 raid456,async_raid6_recov
+async_xor              16384  3 async_pq,raid456,async_raid6_recov
+async_tx               16384  5 async_pq,async_memcpy,async_xor,raid456,async_raid6_recov
+xor                    24576  2 async_xor,btrfs
+raid6_pq              126976  4 async_pq,btrfs,raid456,async_raid6_recov
+raid1                  61440  0
+raid0                  24576  0
+linear                 16384  0
+hid_generic            12288  0
+uas                    32768  0
+usbhid                 86016  0
+hid                   282624  3 usbhid,snd_soc_sdca,hid_generic
+usb_storage            86016  2 uas
+ghash_clmulni_intel    12288  0
+psmouse               225280  0
+nvme                   69632  0
+r8169                 151552  0
+serio_raw              20480  0
+realtek                57344  2
+nvme_core             241664  1 nvme
+nvme_keyring           20480  1 nvme_core
+video                  77824  2 xe,i915
+nvme_auth              28672  1 nvme_core
+ahci                   53248  0
+hkdf                   12288  1 nvme_auth
+pinctrl_tigerlake      28672  0
+libahci                57344  1 ahci
+wmi                    36864  2 video,wmi_bmof
+aesni_intel            98304  0
