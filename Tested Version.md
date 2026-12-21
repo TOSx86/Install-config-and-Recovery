@@ -12,8 +12,8 @@
 # 不能或不確定能成功安裝版本 (Failed／Not Sure)
 | TOS 版本／Package Vesion | packageMD5 | Details |
 | --- | --- | --- |
-| [Version:7.0.1278](https://download3.terra-master.com/TOS%20packages/TOS%20installation%20packages/7.0/x.64/TOS_X642.0_7.0.1278_1778_2609241521.ins) | 12e5576672e0572d5246d04b7bcc806b | Can boot the NAS, but can’t login |
-| [Version 7.0.1298](https://download3.terra-master.com/TOS%20packages/TOS%20installation%20packages/7.0/x.64/TOS_X642.0_7.0.1298_1798_2609290839.ins) | C5B26B58A6B3B3A18FE983CA8F78845A | Can boot the NAS, but can’t login |
+| [Version:7.0.1278](https://download3.terra-master.com/TOS%20packages/TOS%20installation%20packages/7.0/x.64/TOS_X642.0_7.0.1278_1778_2609241521.ins) | 12e5576672e0572d5246d04b7bcc806b | Can boot the NAS, but can’t login [Details](https://github.com/TOSx86/Install-config-and-Recovery/blob/main/screenshots/Error/Error1.jpg?raw=true)|
+| [Version 7.0.1298](https://download3.terra-master.com/TOS%20packages/TOS%20installation%20packages/7.0/x.64/TOS_X642.0_7.0.1298_1798_2609290839.ins) | C5B26B58A6B3B3A18FE983CA8F78845A | Can boot the NAS, but can’t login [Details](https://github.com/TOSx86/Install-config-and-Recovery/blob/main/screenshots/Error/Error1.jpg?raw=true)|
 | [Version 7.0.1341](https://download3.terra-master.com/TOS%20packages/TOS%20installation%20packages/7.0/x.64/TOS_X642.0_7.0.1341_1841_2610092012.ins) | A998C5D6F2C7F089F2C82A8C36EEA0CD | Not Sure |
 | [Version 7.0.1422](https://download3.terra-master.com/TOS%20packages/TOS%20installation%20packages/7.0/x.64/TOS_X642.0_7.0.1422_1922_2610211043.ins) | 0af4078b48cac86209b8a3e41657b246 | Not Sure |
 | [Version 7.0.1536] |  | Not Sure |
